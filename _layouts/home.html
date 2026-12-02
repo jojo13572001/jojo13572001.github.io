@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<div class="home">
+  {%- if page.title -%}<h1 class="page-heading">{{ page.title }}</h1>{%- endif -%}
+  {{ content }}
+
+  {%- assign topics = "Reinforcement Learning,Machine Learning,Deep Learning,Convex Optimization,Other" | split: "," -%}
+
+  <ul class="topic-nav">
+    {%- for t in topics -%}
+      {%- assign tposts = site.posts | where: "topic", t -%}
+      {%- if tposts.size > 0 -%}
+      <li><a href="#{{ t | slugify }}">{{ t }} ({{ tposts.size }})</a></li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+
+  {%- for t in topics -%}
+    {%- assign tposts = site.posts | where: "topic", t -%}
+    {%- if tposts.size > 0 -%}
+    <h2 class="post-list-heading" id="{{ t | slugify }}">{{ t }}</h2>
+    <ul class="post-list">
+      {%- for post in tposts -%}
+      <li>
+        <span class="post-meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+      </li>
+      {%- endfor -%}
+    </ul>
+    {%- endif -%}
+  {%- endfor -%}
+</div>

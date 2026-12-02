@@ -6,3 +6,8 @@ img { max-width: 100%; height: auto; }
 img.center { display: block; margin: 1em auto; }
 img.left { float: left; margin: 0 1em 1em 0; }
 img.right { float: right; margin: 0 0 1em 1em; }
+
+.topic-nav { list-style: none; margin: 0 0 1.5em 0; display: flex; flex-wrap: wrap; gap: .5em 1.2em; }
+.topic-nav li { margin: 0; }
+.home .post-list-heading { border-bottom: 1px solid #e8e8e8; padding-bottom: .2em; margin-top: 1.5em; }
+.home .post-list h3 { margin: 0 0 .6em 0; font-size: 1.1em; }

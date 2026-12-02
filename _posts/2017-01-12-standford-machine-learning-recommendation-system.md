@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Standford Machine Learning - Recommendation System"
 date: 2017-01-12 15:32
 ---

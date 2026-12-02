@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Other"
 title: "GoDevops"
 date: 2016-07-11 11:36
 categories: [database, cluster, distributed, Devops, Golang, Docker]

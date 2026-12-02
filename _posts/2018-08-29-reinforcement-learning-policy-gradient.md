@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Reinforcement Learning"
 title: "Reinforcement Learning - Policy Gradient & Related (DPG, DQN, DDPG, SAC)"
 date: 2018-08-29 10:58
 ---

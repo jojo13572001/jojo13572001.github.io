@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "Convolutional Neural Networks' (CNN) Backward Propagation"
 date: 2017-01-24 16:56
 categories: [CNN, NN]

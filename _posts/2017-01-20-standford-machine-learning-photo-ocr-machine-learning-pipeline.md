@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Standford Machine Learning - Photo OCR (machine learning pipeline)"
 date: 2017-01-20 05:10
 ---

@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Pattern Recognition and Machine Learning (PRML) Ch8. GRAPHICAL MODELS "
 date: 2022-06-06 16:53
 categories: [Probability_Graphical_Model, PGM]

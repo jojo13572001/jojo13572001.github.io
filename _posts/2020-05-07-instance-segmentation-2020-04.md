@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "Instance Segmentation 2020.04 from COCO test-dev data set"
 date: 2020-05-07 07:05
 ---

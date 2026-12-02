@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "Neural Network Design 2/e, ch15. Associative Learning and ch16. Competitive Network"
 date: 2019-11-18 16:33
 categories: [neural_network, unsupervised]

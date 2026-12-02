@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Reinforcement Learning"
 title: "TD(lambda) with Eligility Trace"
 date: 2018-07-22 08:56
 ---

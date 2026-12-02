@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Standford Machine Learning - Kmeans"
 date: 2017-01-08 16:18
 ---

@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "Neural Network Design 2/e, ch27. Prediction Case Study: Magnetic Levitation"
 date: 2020-05-16 10:08
 categories: [neural_network]

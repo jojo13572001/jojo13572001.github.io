@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "Deep Learning An MIT Press book Ch16. Structured Probability Graphical Models for Deep Learning"
 date: 2017-10-06 12:25
 ---

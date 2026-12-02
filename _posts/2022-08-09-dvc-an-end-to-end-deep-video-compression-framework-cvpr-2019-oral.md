@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Deep Learning"
 title: "DVC: An End-to-end Deep Video Compression Framework (CVPR 2019 Oral)"
 date: 2022-08-09 06:54
 ---

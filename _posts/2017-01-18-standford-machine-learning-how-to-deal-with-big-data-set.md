@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Standford Machine Learning - How To Deal With Big Data Set ?(Stochastic Gradient Descent)"
 date: 2017-01-18 06:02
 ---

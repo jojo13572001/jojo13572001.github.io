@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Reinforcement Learning"
 title: "Reinforcement Learning Relational Map"
 date: 2018-06-29 03:41
 ---

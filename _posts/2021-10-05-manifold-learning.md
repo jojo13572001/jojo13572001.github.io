@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Manifold Learning (流型學習)"
 date: 2021-10-05 19:41
 categories: [machine, learning]

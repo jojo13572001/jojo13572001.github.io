@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: "Machine Learning"
 title: "Standford Machine Learning - Anomaly Detection"
 date: 2017-01-09 13:54
 ---
