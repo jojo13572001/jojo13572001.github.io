@@ -13,3 +13,17 @@ img.right { float: right; margin: 0 0 1em 1em; }
 .home .post-list h3 { margin: 0 0 .6em 0; font-size: 1.1em; }
 
 #gd-bg { position: fixed; top: 0; left: 0; z-index: -1; pointer-events: none; }
+
+/* Soft sky-blue background */
+html { min-height: 100%; }
+body {
+  background: linear-gradient(180deg, #cfe8fa 0%, #e3f1fb 40%, #f4f9fd 100%) fixed;
+  color: #1f2d3d;
+}
+a { color: #1d6fb8; }
+a:visited { color: #3b5f99; }
+a:hover { color: #0f4c86; }
+.site-header { border-top-color: #9ccbea; border-bottom-color: #bddcf2; }
+.site-footer { border-top-color: #bddcf2; }
+.home .post-list-heading { border-bottom-color: #a9d0ea; }
+.post-meta { color: #5d7a93; }

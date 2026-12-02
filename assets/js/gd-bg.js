@@ -25,7 +25,7 @@
   }
 
   function drawContours(c) {
-    c.strokeStyle = 'rgba(70,90,140,0.13)';
+    c.strokeStyle = 'rgba(40,100,160,0.16)';
     c.lineWidth = 1;
     for (var k = 1; k <= 14; k++) {
       var r = Math.sqrt(k * 0.045) * S();
