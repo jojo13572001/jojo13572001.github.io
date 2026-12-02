@@ -11,3 +11,5 @@ img.right { float: right; margin: 0 0 1em 1em; }
 .topic-nav li { margin: 0; }
 .home .post-list-heading { border-bottom: 1px solid #e8e8e8; padding-bottom: .2em; margin-top: 1.5em; }
 .home .post-list h3 { margin: 0 0 .6em 0; font-size: 1.1em; }
+
+#gd-bg { position: fixed; top: 0; left: 0; z-index: -1; pointer-events: none; }
