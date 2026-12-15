@@ -1,6 +1,7 @@
 ---
 layout: post
 topic: "Convex Optimization"
+pending: true
 title: "Dual Problem with KKT (凸優化下的對偶問題)"
 date: 2018-10-03 08:15
 ---

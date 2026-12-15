@@ -10,15 +10,19 @@ layout: default
 
   <ul class="topic-nav">
     {%- for t in topics -%}
-      {%- assign tposts = site.posts | where: "topic", t -%}
+      {%- assign tposts = site.posts | where: "topic", t | where_exp: "p", "p.pending != true" -%}
       {%- if tposts.size > 0 -%}
       <li><a href="#{{ t | slugify }}">{{ t }} ({{ tposts.size }})</a></li>
       {%- endif -%}
     {%- endfor -%}
+    {%- assign pend = site.posts | where: "pending", true -%}
+    {%- if pend.size > 0 -%}
+    <li><a href="#pending">Pending ({{ pend.size }})</a></li>
+    {%- endif -%}
   </ul>
 
   {%- for t in topics -%}
-    {%- assign tposts = site.posts | where: "topic", t -%}
+    {%- assign tposts = site.posts | where: "topic", t | where_exp: "p", "p.pending != true" -%}
     {%- if tposts.size > 0 -%}
     <h2 class="post-list-heading" id="{{ t | slugify }}">{{ t }}</h2>
     <ul class="post-list">
@@ -31,5 +35,17 @@ layout: default
     </ul>
     {%- endif -%}
   {%- endfor -%}
+  {%- assign pend = site.posts | where: "pending", true -%}
+  {%- if pend.size > 0 -%}
+  <h2 class="post-list-heading" id="pending">Pending <small>(待補充)</small></h2>
+  <ul class="post-list">
+    {%- for post in pend -%}
+    <li>
+      <span class="post-meta">{{ post.date | date: "%Y-%m-%d" }} · {{ post.topic }}</span>
+      <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    </li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
 </div>
 <script src="{{ '/assets/js/gd-bg.js' | relative_url }}" defer></script>
