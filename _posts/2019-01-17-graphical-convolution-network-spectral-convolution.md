@@ -1,6 +1,6 @@
 ---
 layout: post
-topic: "Deep Learning"
+topic: "Graph Models"
 title: "Graph Neural Network - Spectral Convolution Domain"
 date: 2019-01-17 09:09
 categories: [GNN, GCN]
